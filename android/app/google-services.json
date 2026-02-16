@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "117648705843",
+    "project_id": "saap-bf123",
+    "storage_bucket": "saap-bf123.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:117648705843:android:d6567bf87757bab544d646",
+        "android_client_info": {
+          "package_name": "com.example.sap"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "117648705843-lssecg6f2lt0k8kt1su1jshblpjudam9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sap",
+            "certificate_hash": "c46f9d99b37bb73343417b41aaea5de3f9c397c8"
+          }
+        },
+        {
+          "client_id": "117648705843-emk8p5knp4b0tbet6m0sl8gq7g1dmbdl.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdzRu2mwMR3VGB3E2O-f1u2V65v5EMGq8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "117648705843-emk8p5knp4b0tbet6m0sl8gq7g1dmbdl.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
